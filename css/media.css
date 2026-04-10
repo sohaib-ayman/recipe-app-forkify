@@ -1,0 +1,17 @@
+@media screen and (max-width: 768px){
+    .recipeCategories{
+    flex-direction: column; 
+    }
+
+    .recipeCategory{
+        width: 90%;
+    }
+
+    .Recipes{
+        flex-direction: column;
+    }
+
+    .Recipe{
+        width: 90%;
+    }
+}
